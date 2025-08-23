@@ -14,6 +14,8 @@ namespace Files_and_text
             //string text = "Hello this is my first saved file! ";
             //File.WriteAllText("myFile.txt", text);
             //Console.WriteLine("File saved successfully!");
+            string Createfile;
+
 
 
             string content = File.ReadAllText("myfile.txt");
